@@ -6,14 +6,14 @@ import androidx.room.Room
 import androidx.room.RoomDatabase
 
 @Database(
-    entities = [SpamTerm::class, SmsRecord::class],
-    version = 4,
+    entities = [SpamTerm::class, EnhancedSmsRecord::class],
+    version = 5,
     exportSchema = false
 )
 abstract class AppDatabase : RoomDatabase() {
     
     abstract fun spamTermDao(): SpamTermDao
-    abstract fun smsDao(): SmsDao
+    abstract fun enhancedSmsDao(): EnhancedSmsDao
     
     companion object {
         @Volatile

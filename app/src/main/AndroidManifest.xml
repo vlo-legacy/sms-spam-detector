@@ -55,6 +55,12 @@
             android:enabled="true"
             android:exported="false" />
 
+        <!-- Quick Action Receiver for Enhanced Notifications -->
+        <receiver
+            android:name=".QuickActionReceiver"
+            android:enabled="true"
+            android:exported="false" />
+
     </application>
 
 </manifest>

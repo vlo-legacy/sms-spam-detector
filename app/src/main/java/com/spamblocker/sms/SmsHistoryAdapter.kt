@@ -9,8 +9,8 @@ import java.text.SimpleDateFormat
 import java.util.*
 
 class SmsHistoryAdapter(
-    private var smsRecords: List<SmsRecord> = emptyList(),
-    private val onItemClick: (SmsRecord) -> Unit = {}
+    private var smsRecords: List<EnhancedSmsRecord> = emptyList(),
+    private val onItemClick: (EnhancedSmsRecord) -> Unit = {}
 ) : RecyclerView.Adapter<SmsHistoryAdapter.SmsViewHolder>() {
 
     private val dateFormat = SimpleDateFormat("HH:mm", Locale.getDefault())
@@ -52,7 +52,7 @@ class SmsHistoryAdapter(
         }
         
         // Set metrics
-        holder.scoreText.text = "Score: ${String.format("%.2f", smsRecord.score)}"
+            holder.scoreText.text = "Score: ${String.format("%.2f", smsRecord.finalScore)}"
         holder.confidenceText.text = "${(smsRecord.confidence * 100).toInt()}%"
         holder.processingTimeText.text = "${smsRecord.processingTimeMs}ms"
         
@@ -64,7 +64,7 @@ class SmsHistoryAdapter(
 
     override fun getItemCount(): Int = smsRecords.size
 
-    fun updateData(newSmsRecords: List<SmsRecord>) {
+    fun updateData(newSmsRecords: List<EnhancedSmsRecord>) {
         android.util.Log.d("SmsHistoryAdapter", "Updating data with ${newSmsRecords.size} records")
         smsRecords = newSmsRecords
         notifyDataSetChanged()
