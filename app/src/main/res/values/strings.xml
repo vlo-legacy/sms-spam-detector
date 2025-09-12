@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SMS Spam Blocker</string>
+    
+    <!-- Main Activity -->
+    <string name="status_initializing">Initializing spam blocker...</string>
+    <string name="status_active">SMS Spam Blocker Active</string>
+    <string name="status_permissions_required">Permissions Required</string>
+    <string name="status_loading">Loading...</string>
+    
+    <!-- Buttons -->
+    <string name="test_spam_detection">Test Spam Detection</string>
+    <string name="manage_database">Manage Database</string>
+    <string name="export_data">Export Data</string>
+    <string name="settings">Settings</string>
+    
+    <!-- Permissions -->
+    <string name="permissions_title">Permissions Required</string>
+    <string name="permissions_message">SMS permissions are required for spam blocking. Please grant permissions in Settings.</string>
+    <string name="open_settings">Open Settings</string>
+    
+    <!-- Test Dialog -->
+    <string name="test_dialog_title">Test Spam Detection</string>
+    <string name="test_input_hint">Enter message to test spam detection...</string>
+    <string name="test_button">Test</string>
+    <string name="cancel">Cancel</string>
+    
+    <!-- Training Dialog -->
+    <string name="training_dialog_title">Add Training Data</string>
+    <string name="training_dialog_message">Help improve the classifier:</string>
+    <string name="mark_as_spam">Mark as SPAM</string>
+    <string name="mark_as_ham">Mark as HAM</string>
+    
+    <!-- Statistics -->
+    <string name="statistics_title">Statistics</string>
+    <string name="performance_title">Performance</string>
+    <string name="database_info_title">Database Information</string>
+    <string name="sms_history_title">Recent SMS History</string>
+    
+    <!-- Notifications -->
+    <string name="notification_channel_name">Spam Blocker</string>
+    <string name="notification_channel_description">Notifications about blocked spam messages</string>
+    <string name="spam_blocked_title">Spam Message Blocked</string>
+    
+    <!-- Error Messages -->
+    <string name="error_database_init">Database initialization failed</string>
+    <string name="error_classification">Classification failed</string>
+    <string name="error_training_data">Failed to add training data</string>
+    <string name="error_export">Export failed</string>
+    
+    <!-- Success Messages -->
+    <string name="training_data_added">Training data added successfully</string>
+    <string name="export_completed">Export completed</string>
+</resources>
